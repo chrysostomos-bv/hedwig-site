@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Hedwig – questions and solutions</title>
+<link rel="alternate" hreflang="nl" href="https://hedwig-app.nl/vragen.html">
+<link rel="alternate" hreflang="en" href="https://hedwig-app.nl/en/vragen.html">
+<meta name="description" content="Frequently asked questions about Hedwig and a step-by-step guide: what do you see, and what can you do.">
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Regular.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Bold.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Italic.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-BoldItalic.woff2) format("woff2")}
+:root{--bg:#FFFFFF;--ink:#1C1C1E;--muted:#5b5b5f;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FAFAF8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:19px;line-height:1.55}
+a{color:var(--azure)}
+header{display:flex;align-items:center;gap:16px;padding:22px 20px;max-width:860px;margin:0 auto}
+.mark{position:relative;width:48px;height:48px;border-radius:22.4%;overflow:hidden;flex:none;background:var(--bg)}
+.mark i{position:absolute;width:62%;height:62%;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
+.mark .g{background:var(--green);left:0;top:0}.mark .y{background:var(--yellow);right:0;top:0}
+.mark .a{background:var(--azure);left:0;bottom:0}.mark .r{background:var(--red);right:0;bottom:0}
+header .name{font-size:28px;font-weight:700}
+nav{max-width:860px;margin:0 auto;padding:0 20px 8px;display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700}
+main{max-width:860px;margin:0 auto;padding:12px 20px 60px}
+h1{font-size:34px;line-height:1.2;margin:.4em 0}
+h2{font-size:24px;margin-top:1.6em}
+h3{font-size:20px;margin-top:1.4em}
+p.lead{font-size:22px}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:17px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e6dcc4}
+th{background:#f3ead4}
+.card{background:var(--card);border:2px solid #e6dcc4;border-radius:18px;padding:18px 22px;margin:1em 0}
+footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:16px;border-top:1px solid #e6dcc4}
+.muted{color:var(--muted)}
+.cta{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:21px;padding:14px 26px;border-radius:16px;margin:.4em 0}
+.cta.alt{background:var(--azure)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:1em 0}
+.step{background:var(--card);border:2px solid #e6dcc4;border-radius:18px;padding:16px 18px}
+.step b{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1C3B6F;color:#fff;text-align:center;line-height:38px;font-size:20px;margin-bottom:8px}
+.step h3{margin:.2em 0 .4em;font-size:20px}
+.step p{margin:0;font-size:17px}
+.wijzer{background:var(--card);border:2px solid #e6dcc4;border-radius:18px;padding:18px 22px;margin:1em 0}
+.wijzer label{display:block;font-weight:700;margin-bottom:8px}
+.wijzer select{font:inherit;font-size:19px;padding:12px 14px;border:3px solid #1C3B6F;border-radius:14px;background:#fff;width:100%;max-width:640px}
+.antwoord{display:none;margin-top:16px;padding:16px 18px;background:#FFF3C4;border-radius:14px}
+.antwoord.open{display:block}
+.faq h3{margin:1.4em 0 .3em;font-size:21px}
+.faq h3 small{color:var(--muted);font-weight:400;font-size:15px;margin-left:8px}
+.faq p{margin:.3em 0}
+.faq ol{margin:.3em 0 .6em 1.2em}
+.faq ol li{margin:.25em 0}
+.stap{color:var(--muted);font-size:16px}
+@media (max-width:600px){body{font-size:17px}h1{font-size:28px}.steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="mark"><i class="g"></i><i class="y"></i><i class="a"></i><i class="r"></i></div><div class="name">Hedwig</div></header>
+<nav><a href="/en/">Hedwig</a><a href="/en/meedoen.html">Join the test</a><a href="/en/hulp.html">Help and contact</a><a href="/en/vragen.html">Questions and solutions</a><a href="/en/zakelijk.html">For organisations</a><a href="/en/privacy.html">Privacy</a><a href="/licentie.html#english">Licence terms</a><a href="/techniek.html#english-summary">Technology</a><a href="https://chrysostomos.nl">Publisher</a><a href="/vragen.html" lang="nl" hreflang="nl">Nederlands</a></nav>
+<main>
+<h1>Questions and solutions</h1>
+<p class="lead">What do you see? Choose it below, and the steps appear underneath. Each answer has a number (H1 to H18); we also mention that number in our e-mails.</p>
+<div class="wijzer">
+<label for="keuze">What do you see?</label>
+<select id="keuze"><option value="">Choose…</option><option value="H1">Hedwig hears nothing; the dot stays red</option><option value="H2">The names are wrong, or it says “Unknown speaker”</option><option value="H3">It goes too fast; the reader gets confused or tired</option><option value="H4">Hedwig stops after a few minutes, or reports that the credit is used up</option><option value="H5">It does not work without internet</option><option value="H6">I cannot install Hedwig, or the TestFlight link does not work</option><option value="H7">The photos at the bottom are gone, or the text has disappeared</option><option value="H8">New iPad: all the people are gone</option><option value="H9">Someone wants their photo or voice to disappear</option><option value="H10">The television does not show the conversation</option><option value="H11">The keyboard covers the text, or keys drop off with large letters</option><option value="H12">Hedwig freezes or closes by itself</option><option value="H13">Does it work with my hearing aid, in Flemish, in English?</option><option value="H14">Is Hedwig a medical device? May it be used in a nursing home?</option><option value="H15">My mother or father does not want it, or finds it too much</option><option value="H16">What does Hedwig cost, and what happens if you stop?</option><option value="H17">How do I get a Speechmatics key, and what does it cost?</option><option value="H18">The iPad jumps to the home screen or another app</option></select>
+<div id="antwoord" class="antwoord"></div>
+</div>
+<p>Look for yourself first: in Hedwig under Settings › Help there is <strong>Is everything working?</strong> with five checks (microphone, internet, Speechmatics, speech models, iPad) and for every red or orange line what you can do. If that does not help: <a href="mailto:support@hedwig-app.nl">support@hedwig-app.nl</a>, or in Hedwig <em>send the maker a message</em>. A human answers within two working days.</p>
+<div class="faq">
+<h3 id="h1">Hedwig hears nothing; the dot stays red<small>H1</small></h3>
+<ol><li>Look at Settings › Help › <strong>Is everything working?</strong>: does the microphone bar move when you say something?</li><li>If not: open the iPad's Settings app › Privacy &amp; Security › Microphone and turn Hedwig on.</li><li>Is the iPad in a closed cover? Put it upright in the stand.</li><li>Is a Bluetooth hearing aid or headphone connected? It sometimes takes over the microphone. Turn Bluetooth off for a moment, or choose the microphone at Settings › More › Microphone.</li><li>Does the bar move and is there still no text? Then we would like to know: send the result of Is everything working? to the maker.</li></ol>
+<h3 id="h2">The names are wrong, or it says “Unknown speaker”<small>H2</small></h3>
+<ol><li>Do the introduction round again for the person who is recognised wrongly: Participants (the blue key) › the pencil › record the voice again. Speak calmly, 15 seconds, an arm's length from the iPad.</li><li>Check at Participants whether everyone at the table is ticked and whether the number of people is right (the plus if someone joins).</li><li>During the conversation, tap the portrait or the name under a speech balloon and choose who it is; Hedwig learns from that.</li><li>Does it say “Unknown speaker”? Then someone is joining in whom Hedwig does not know. In “Conversation” a bar appears at the top: Who is this? (choose someone known or add someone), Don't show, or Leave it. In the “Simple” view you tap the unknown speaker; you then arrive in the “Conversation” view. If nobody has been entered yet, everyone is called “Speaker 1”, “Speaker 2”: then do the introduction round first.</li><li>Two voices that sound very much alike remain difficult. If it still goes wrong after a new recording with clearly different voices, please write to us.</li></ol>
+<h3 id="h3">It goes too fast; the reader gets confused or tired<small>H3</small></h3>
+<ol><li>Choose the simple view with the switch key at the top right (a blue key with a screen on it; the same key takes you back). The conversation in extra large letters, with the face of whoever is speaking and only the Start key at the bottom; if only one person is talking with the reader, only the text. Meant for four people at most, the reader included; nobody joins unexpectedly there.</li><li>Set the reading pace to Calm or Slow (Settings › Reading pace).</li><li>Start small: over coffee with two people, not at a birthday with twelve. If the reader wants to read something again: in “Simple” you slide the text back with your finger (in “Conversation”: a tap on Look back), after which it catches up by itself.</li><li>This is not a fault in the app. It is a matter of getting used to it, and that takes time — sometimes weeks.</li></ol>
+<h3 id="h4">Hedwig stops after a few minutes, or reports that the credit is used up<small>H4</small></h3>
+<ol><li>In the “Simple” view Hedwig then keeps listening on the iPad itself (the dot turns blue); that costs nothing, but recognition is clearly less good. In the “Conversation” view Hedwig waits and one key takes you to “Simple”. Hedwig works best with internet.</li><li>Listening over the internet: check in your Speechmatics account whether there is credit, and at Settings › More › Speechmatics whether the monthly amount has not been reached.</li><li>Without a Speechmatics key Hedwig always listens on the iPad itself; the choice “always on the iPad” no longer exists, because that recognition makes too much of a difference.</li><li>Is there credit, is the key right and does Hedwig still stop? Write to us with the date and time.</li></ol>
+<h3 id="h5">It does not work without internet<small>H5</small></h3>
+<ol><li>Listening without internet is an emergency provision for when the Wi-Fi drops out, and works in the “Simple” view; recognition is then clearly less good than over the internet. In the “Conversation” view Hedwig waits until there is a connection again.</li><li>For that the speech models have to be on the iPad once (about 700 MB): Settings › More › Without internet › Download. On Wi-Fi, with the iPad on its charger.</li><li>Check at Is everything working? whether the iPad has at least 2 GB free.</li><li>If the download fails after two attempts, write to us.</li></ol>
+<h3 id="h6">I cannot install Hedwig, or the TestFlight link does not work<small>H6</small></h3>
+<ol><li>Hedwig works on an iPad with an M chip (M1 or newer), 8 GB of memory and a screen of about 11 inches or larger, with iPadOS 17 or newer: the iPad Air from 2022 or the iPad Pro from 2021; best of all a 13-inch iPad Air or iPad Pro with M2 or newer. Not on an iPhone; on the standard iPad, the iPad mini and older iPads Hedwig does start, but those are not supported.</li><li>During the test: first install the TestFlight app from the App Store, then open the invitation e-mail on the iPad and tap the button.</li><li>An invitation expires after 90 days; write to us for a new one.</li></ol>
+<h3 id="h7">The photos at the bottom are gone, or the text has disappeared<small>H7</small></h3>
+<ol><li>That is intended. As soon as the conversation stops or the iPad locks, the text is gone: Hedwig keeps no conversations.</li><li>The photos come back by themselves as soon as someone speaks and is recognised, or when you tick someone at Participants.</li></ol>
+<h3 id="h8">New iPad: all the people are gone<small>H8</small></h3>
+<ol><li>The people, photos and voices are deliberately not in the iCloud backup. Use the transfer to another iPad (Settings › More › Transfer): both iPads on the same Wi-Fi, the old one sends, the new one receives.</li><li>If the transfer does not work, write to us.</li></ol>
+<h3 id="h9">Someone wants their photo or voice to disappear<small>H9</small></h3>
+<ol><li>Participants › the bin next to that person. Photo and voice are erased from the iPad.</li><li>Erase everything: Settings › Erase. Nothing is stored on a server, so with that it is gone.</li><li>You can always send a formal request by e-mail; the maker handles it personally.</li></ol>
+<h3 id="h10">The television does not show the conversation<small>H10</small></h3>
+<ol><li>Connect the iPad with AirPlay or a USB-C cable; the television then shows the same as the iPad.</li><li>Only the subtitles, extra large: Settings › View › Second screen. That applies from the next time you connect.</li><li>If the picture stays black with a cable, write to us with the type of television and cable.</li></ol>
+<h3 id="h11">The keyboard covers the text, or keys drop off with large letters<small>H11</small></h3>
+<ol><li>Install the latest version (TestFlight or App Store).</li><li>Make the letters one step smaller with the key at the top.</li><li>Does it still happen with the latest version? Write to us with a screenshot.</li></ol>
+<h3 id="h12">Hedwig freezes or closes by itself<small>H12</small></h3>
+<ol><li>Close Hedwig completely (swipe up in the app switcher) and open her again.</li><li>Is the iPad on the latest iPadOS? The iPad's Settings › General › Software Update.</li><li>If it happens more often, write to us: what you were doing at that moment, and the result of Is everything working?</li></ol>
+<h3 id="h13">Does it work with my hearing aid, in Flemish, in English?<small>H13</small></h3>
+<ol><li>The hearing aid and Hedwig are separate; Hedwig does not replace it and does not interfere with it.</li><li>Dutch and English. Flemish and dialect go as well as the speech recognition can manage; Hedwig cannot improve that herself.</li><li>Need another language? Let us know; we keep track of what is asked for often.</li></ol>
+<h3 id="h14">Is Hedwig a medical device? May it be used in a nursing home?<small>H14</small></h3>
+<ol><li>Hedwig is a social aid, not a medical device: for ordinary conversations, not for the doctor's or important decisions.</li><li>At the table the family asks the people who are talking themselves. Hedwig keeps nothing: no sound and no text. Photos and names stay on the iPad. When listening over the internet the sound goes, only after your consent, to the speech service Speechmatics (servers in the European Union), which turns it into text; a voice profile goes along under a number that changes with every conversation, without name or photo. See the <a href="/en/privacy.html">privacy policy</a>. Anyone who does not want to, skips the photo or the voice.</li><li>Care locations: get in touch, that is a separate route.</li></ol>
+<h3 id="h15">My mother or father does not want it, or finds it too much<small>H15</small></h3>
+<ol><li>That is the most important question we get, and not a fault. Start with the family: let them see and use Hedwig first, then the reader.</li><li>Start small: once over coffee, simple view, two people. Not straight away at a busy birthday.</li><li>Short films and an A4 sheet are on their way to make the first time easier; see Help.</li></ol>
+<h3 id="h16">What does Hedwig cost, and what happens if you stop?<small>H16</small></h3>
+<ol><li>In the App Store Hedwig will be a monthly or yearly subscription, through your Apple account; the price has not been set yet. You can always cancel in the iPad's Settings › Subscriptions.</li><li>If you stop the subscription, Hedwig no longer listens; the people, photos and settings stay on the iPad until you erase them.</li><li>Listening over the internet goes through your own account with Speechmatics: a new account receives a one-off credit of $ 100 (about 125 hours of listening, valid for a year); after that Speechmatics bills you per hour, about $ 0.80 per hour — see H17. Listening on the iPad itself is included as an emergency provision.</li><li>During the TestFlight test you pay nothing.</li></ol>
+</div>
+<h2>Contact</h2>
+<h3 id="h17">How do I get a Speechmatics key, and what does it cost?<small>H17</small></h3>
+<ol><li>You do this once, on a computer or on the iPad. It takes about five minutes.</li><li>Go to <a href="https://portal.speechmatics.com" rel="noopener">portal.speechmatics.com</a> and create an account (Sign up) with an e-mail address. No bank card is needed.</li><li>Choose <strong>API keys</strong> in the menu and then <strong>Create</strong> (or Generate new key). Give the key a name, for example “Hedwig”, and copy it straight away: it is shown only once.</li><li>On the iPad open Hedwig › Settings › <strong>Speechmatics</strong>, paste the key into the field and tap <strong>Check the key</strong>. Green? Done. The key stays on this iPad.</li><li>Cost: a new account receives a one-off credit of $ 100 from Speechmatics, valid for a year (as of November 2026). Hedwig uses about $ 0.80 per hour of listening, so that is about 125 hours; silence does not count. If the credit is used up or the year is over, Hedwig keeps listening on the iPad itself, until you enter a bank card with Speechmatics; after that Speechmatics bills you per hour. It is the same quality as paid: so from day one you test with the best there is. How much has been used you can see in your account with Speechmatics and, as an estimate, in Hedwig at Settings › More › Usage and cost.</li></ol>
+<h3 id="h18">The iPad jumps to the home screen or another app<small>H18</small></h3>
+<ol><li>Turn on <strong>Guided Access</strong>: iPad Settings › Accessibility › Guided Access › on, and choose a passcode.</li><li>Open Hedwig and press the iPad's top button three times quickly; tap Start (top right). Hedwig now stays on the screen, even with a tap next to a key or on the home bar.</li><li>Turning it off: press the top button three times, enter the passcode, End.</li><li>Tip for an iPad that is only for Hedwig: in Hedwig at Settings › Reader turn on “Listen as soon as Hedwig opens”; then Start is no longer needed.</li></ol>
+<p><a href="mailto:support@hedwig-app.nl">support@hedwig-app.nl</a>. State the number of the question (H1–H18) if there is one, the version of Hedwig and iPadOS (these go along automatically from the app), and what you were doing at that moment. Never text of a conversation.</p>
+</main>
+<script>
+(function(){
+  var s=document.getElementById('keuze'),a=document.getElementById('antwoord');
+  function toon(id){var h=document.getElementById(id.toLowerCase());if(!h){a.className='antwoord';return;}
+    var ol=h.nextElementSibling;a.innerHTML='<strong>'+h.firstChild.textContent+'</strong>'+ol.outerHTML+'<p class="stap"><a href="#'+id.toLowerCase()+'">Permanent link: '+id+'</a></p>';a.className='antwoord open';}
+  s.addEventListener('change',function(){if(s.value){toon(s.value);history.replaceState(null,'','#'+s.value.toLowerCase());}});
+  var h=location.hash.replace('#','').toUpperCase();if(h&&/^H\d+$/.test(h)){s.value=h;toon(h);}
+})();
+</script>
+<footer>Hedwig is a brand and design of Kai Guldemond (© 2026) and is published under licence by Chrysostomos B.V., Muiderstraat 1, 1011 PZ Amsterdam, the Netherlands (Chamber of Commerce (KvK) 34205455, VAT NL8132.58.455.B01). Not a medical device.</footer>
+</body>
+</html>
