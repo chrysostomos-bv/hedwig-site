@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Hedwig – how Hedwig knows who is speaking</title>
+<meta name="description" content="How Hedwig recognises on a single iPad who is speaking at the table, in brief.">
+<style>
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Regular.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Bold.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Italic.woff2) format("woff2")}
+@font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-BoldItalic.woff2) format("woff2")}
+:root{--bg:#FFFFFF;--ink:#1D4E89;--muted:#1D4E89;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FFFFFF;--navy:#1D4E89}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:19px;line-height:1.55}
+a{color:var(--navy)}
+header{display:flex;align-items:center;gap:16px;padding:22px 20px;max-width:860px;margin:0 auto}
+.mark{position:relative;width:48px;height:48px;border-radius:22.4%;overflow:hidden;flex:none;background:var(--bg)}
+.mark i{position:absolute;width:62%;height:62%;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
+.mark .g{background:var(--green);left:0;top:0}.mark .y{background:var(--yellow);right:0;top:0}
+.mark .a{background:var(--azure);left:0;bottom:0}.mark .r{background:var(--red);right:0;bottom:0}
+header .name{font-size:28px;font-weight:700}
+nav{max-width:860px;margin:0 auto;padding:0 20px 8px;display:flex;gap:10px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:700;background:var(--azure);color:#fff;padding:8px 14px;border-radius:12px}
+main{max-width:860px;margin:0 auto;padding:12px 20px 60px}
+h1{font-size:34px;line-height:1.2;margin:.4em 0;color:var(--navy)}
+h2{font-size:24px;margin-top:1.6em;color:var(--navy)}
+h3{font-size:20px;margin-top:1.4em}
+p.lead{font-size:22px}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:17px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #9FB0CC}
+th{background:var(--navy);color:#fff}
+.card{background:var(--card);border:3px solid var(--navy);border-radius:18px;padding:18px 22px;margin:1em 0}
+footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:16px;border-top:3px solid var(--navy)}
+.muted{color:var(--muted)}
+@media (max-width:600px){body{font-size:17px}h1{font-size:28px}}
+</style>
+</head>
+<body>
+<header><div class="mark"><i class="g"></i><i class="y"></i><i class="a"></i><i class="r"></i></div><div class="name">Hedwig</div></header>
+<nav><a href="/en/">Hedwig</a><a href="/en/meedoen.html">Join the test</a><a href="/en/hulp.html">Help and contact</a><a href="/en/vragen.html">Questions and solutions</a><a href="/en/zakelijk.html">For organisations</a><a href="/en/privacy.html">Privacy</a><a href="/licentie.html#english">Licence terms</a><a href="/en/techniek.html">Technology</a><a href="https://chrysostomos.nl">Publisher</a><a href="/techniek.html" lang="nl" hreflang="nl">Nederlands</a></nav>
+<main>
+<h1>How Hedwig knows who is speaking</h1><p class="lead"><strong>The method in brief.</strong></p>
+<div class="card"><p>This page is for anyone who wants to know how Hedwig works technically. Do you simply use Hedwig at the table? Then you will find everything you need at <a href="/en/hulp.html">Help and contact</a> and <a href="/en/vragen.html">Questions and solutions</a>.</p></div>
+<h2>The problem</h2>
+<p>One iPad stands upright on a table where a few people talk across each other. One of them is hard of hearing and reads along. Each sentence must show who said it, quickly enough to follow the conversation, with nothing worn or touched and without the conversation being kept.</p>
+<h2>The voice</h2>
+<p>Hedwig recognises who is speaking by voice alone. In the introduction round each person types a name and reads a few sentences aloud. A voice profile is made from that. During the conversation each stretch of speech is compared with those profiles and the name is shown with it.</p>
+<h2>A voice Hedwig does not know</h2>
+<p>A voice Hedwig does not know never gets someone else's name. What that voice says appears in a grey balloon without a name. Tap that balloon to choose who it is.</p>
+<h2>The words</h2>
+<p>With consent, the sound goes to a speech service (Speechmatics), which turns it into text. Without internet the iPad listens itself; that recognition is less good. Words appear at once, lighter at first while they can still change. A word that has settled does not change again, so the text does not jump while you read.</p>
+<h2>What Hedwig does not do</h2>
+<p>Hedwig does not keep conversations. She recognises no one by their face: the camera only takes a photo if you choose to, and is off during the conversation. What happens to data is set out in the <a href="/en/privacy.html">privacy policy</a>.</p>
+</main>
+<footer>Hedwig is a brand and design of Kai Guldemond (© 2026) and is published under licence by Chrysostomos B.V., Muiderstraat 1, 1011 PZ Amsterdam, the Netherlands (Chamber of Commerce (KvK) 34205455, VAT NL8132.58.455.B01). Not a medical device.</footer>
+</body>
+</html>
