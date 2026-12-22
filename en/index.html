@@ -14,10 +14,10 @@
 @font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Bold.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:400;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-Italic.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/AtkinsonHyperlegible-BoldItalic.woff2) format("woff2")}
-:root{--bg:#FFFFFF;--ink:#1C1C1E;--muted:#5b5b5f;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FFFFFF;--navy:#1C3B6F}
+:root{--bg:#FFFFFF;--ink:#1D4E89;--muted:#1D4E89;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FFFFFF;--navy:#1D4E89}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:19px;line-height:1.55}
-a{color:var(--azure)}
+a{color:var(--navy)}
 header{display:flex;align-items:center;gap:16px;padding:22px 20px;max-width:860px;margin:0 auto}
 .mark{position:relative;width:48px;height:48px;border-radius:22.4%;overflow:hidden;flex:none;background:var(--bg)}
 .mark i{position:absolute;width:62%;height:62%;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
@@ -31,19 +31,19 @@ h1{font-size:34px;line-height:1.2;margin:.4em 0;color:var(--navy)}
 h2{font-size:24px;margin-top:1.6em;color:var(--navy)}
 h3{font-size:20px;margin-top:1.4em}
 p.lead{font-size:22px}
-p.slogan{font-size:26px;font-weight:700;color:#1C3B6F;margin:.2em 0 .6em}
+p.slogan{font-size:26px;font-weight:700;color:#1D4E89;margin:.2em 0 .6em}
 table{border-collapse:collapse;width:100%;margin:1em 0;font-size:17px}
 th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #9FB0CC}
 th{background:var(--navy);color:#fff}
 .card{background:var(--card);border:3px solid var(--navy);border-radius:18px;padding:18px 22px;margin:1em 0}
 footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:16px;border-top:3px solid var(--navy)}
-video.film{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--navy);margin:1em 0;background:#000}
+video.film{display:block;width:100%;height:auto;border-radius:18px;border:3px solid var(--navy);margin:1em 0;background:#fff}
 .muted{color:var(--muted)}
 .cta{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:21px;padding:14px 26px;border-radius:16px;margin:.4em 0}
 .cta.alt{background:var(--azure)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:1em 0}
 .step{background:var(--card);border:3px solid var(--navy);border-radius:18px;padding:16px 18px}
-.step b{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1C3B6F;color:#fff;text-align:center;line-height:38px;font-size:20px;margin-bottom:8px}
+.step b{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1D4E89;color:#fff;text-align:center;line-height:38px;font-size:20px;margin-bottom:8px}
 .step h3{margin:.2em 0 .4em;font-size:20px}
 .step p{margin:0;font-size:17px}
 @media (max-width:600px){body{font-size:17px}h1{font-size:28px}.steps{grid-template-columns:1fr}}
@@ -56,9 +56,7 @@ video.film{display:block;width:100%;height:auto;border-radius:18px;border:3px so
 <h1>The conversation at the table, in large letters</h1>
 <p class="slogan">If you can read, you can listen!</p>
 <p class="lead">Hedwig shows on an iPad what is being said at the table: in large letters, in speech balloons, with the name and the photo or figure of whoever is speaking. That way someone who is hard of hearing can simply keep following the family's conversation.</p>
-<p class="muted">The films below are in Dutch.</p>
-<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-aan-tafel.jpg"><source src="/films/hedwig-aan-tafel.mp4" type="video/mp4"></video>
-<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-het-voorstelrondje.jpg"><source src="/films/hedwig-het-voorstelrondje.mp4" type="video/mp4"></video>
+<p class="muted">The films on this page are in Dutch.</p>
 <video class="film" controls playsinline preload="metadata" poster="/films/hedwig-de-koffieochtend.jpg"><source src="/films/hedwig-de-koffieochtend.mp4" type="video/mp4"></video>
 <p><a class="cta" href="/en/meedoen.html">Join the test</a> &nbsp; <a class="cta alt" href="/en/hulp.html">How it works</a></p>
 
@@ -67,17 +65,16 @@ video.film{display:block;width:100%;height:auto;border-radius:18px;border:3px so
 <div class="step"><b>1</b><h3>Put the iPad on the table</h3><p>Upright in the stand of its cover, in the middle of the table, the screen facing the reader. No extra devices, no account.</p></div>
 <div class="step"><b>2</b><h3>Do the introduction round</h3><p>Hand the iPad to everyone in turn: type a name, choose a figure or a photo, read a few sentences aloud. After that Hedwig knows everyone's voice.</p></div>
 <div class="step"><b>3</b><h3>Just keep talking</h3><p>Hedwig writes along, word by word, in a speech balloon next to whoever says it. If the reader wants to read something again, she slides the text back with a finger. The text then catches up by itself.</p></div>
+</div>
 
 <h2>What Hedwig looks like</h2>
 <p>Three recordings of the app itself, without sound.</p>
 <p><strong>The beginning.</strong> The start screen, before anyone has been added.</p>
-<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-begin.jpg"><source src="/films/hedwig-app-begin.mp4" type="video/mp4"></video>
+<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-begin.jpg?v=20261222"><source src="/films/hedwig-app-begin.mp4?v=20261222" type="video/mp4"></video>
 <p><strong>Tour and introduction round.</strong> The keys one by one, and how someone introduces themselves with a name and a figure.</p>
-<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-rondleiding-en-voorstelrondje.jpg"><source src="/films/hedwig-app-rondleiding-en-voorstelrondje.mp4" type="video/mp4"></video>
-<p><strong>The conversation.</strong> What is said in speech balloons, looking back with a finger, and then adding someone with a figure or a photo.</p>
-<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-gesprek.jpg"><source src="/films/hedwig-app-gesprek.mp4" type="video/mp4"></video>
-
-</div>
+<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-rondleiding-en-voorstelrondje.jpg?v=20261222"><source src="/films/hedwig-app-rondleiding-en-voorstelrondje.mp4?v=20261222" type="video/mp4"></video>
+<p><strong>The conversation.</strong> What is said in speech balloons, looking back with a finger, and then adding someone with a name and a figure.</p>
+<video class="film" controls playsinline preload="metadata" poster="/films/hedwig-app-gesprek.jpg?v=20261222"><source src="/films/hedwig-app-gesprek.mp4?v=20261222" type="video/mp4"></video>
 
 <h2>Who it is for</h2>
 <p>For anyone who can no longer keep up with the conversation at the table: not because that person hears nothing, but because four people talk at once and a hearing aid falls short at a busy table. And for the family around them, who would like to simply keep talking.</p>
@@ -98,14 +95,14 @@ video.film{display:block;width:100%;height:auto;border-radius:18px;border:3px so
 </ul>
 <h2>What Hedwig does not do</h2>
 <ul>
-<li>Keep anything: as soon as the conversation stops, the text is erased.</li>
+<li>Keep anything: the text is erased five minutes after Stop, and at once when the iPad locks.</li>
 <li>Share or export anything. Photos, names and voices stay on the iPad.</li>
 <li>No account, no advertising, no tracking.</li>
 </ul>
 
 <h2>Frequently asked questions</h2>
 <ul>
-<li><strong>Which iPad?</strong> An iPad with an M chip (M1 or newer), 8 GB of memory and a screen of about 11 inches or larger, with iPadOS 17 or newer: the iPad Air from 2022 or the iPad Pro from 2021; recommended: 13 inch with M2 or newer. Plus a cover or stand in which it stands upright.</li>
+<li><strong>Which iPad?</strong> An iPad with an M chip (M1 or newer), 8 GB of memory and a screen of about 11 inches or larger, with iPadOS 17 or newer: the iPad Air from 2022 or the iPad Pro from 2021; recommended: 13 inch with M2 or newer. Plus a cover or stand in which it stands upright. Do you have an older iPad? We are curious how Hedwig does on it. The text may lag behind, but <a href="/en/meedoen.html">do give it a try</a> and tell us what you notice.</li>
 <li><strong>Does everyone at the table have to do something?</strong> The introduction round, once, for a few minutes. After that nothing: just talk.</li>
 <li><strong>Does Hedwig hear everything?</strong> Hedwig looks for exactly as many voices as the family states. If someone joins in whom Hedwig does not know, those words stand in a grey balloon, without a name; with a tap on the balloon you say who it is or add someone.</li>
 <li><strong>Is it not too much for the reader?</strong> It can be, certainly at first. That is why only the conversation is in view while listening, in large letters, with one key at the bottom. Start small, over coffee, not at a birthday with twelve people.</li>

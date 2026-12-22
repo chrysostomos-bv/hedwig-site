@@ -14,10 +14,10 @@
 @font-face{font-family:"Atkinson Hyperlegible";font-style:normal;font-weight:700;font-display:swap;src:url(fonts/AtkinsonHyperlegible-Bold.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/AtkinsonHyperlegible-Italic.woff2) format("woff2")}
 @font-face{font-family:"Atkinson Hyperlegible";font-style:italic;font-weight:700;font-display:swap;src:url(fonts/AtkinsonHyperlegible-BoldItalic.woff2) format("woff2")}
-:root{--bg:#FFFFFF;--ink:#1C1C1E;--muted:#5b5b5f;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FFFFFF;--navy:#1C3B6F}
+:root{--bg:#FFFFFF;--ink:#1D4E89;--muted:#1D4E89;--green:#4C9A2F;--yellow:#F6C200;--azure:#007DB3;--red:#CC0605;--card:#FFFFFF;--navy:#1D4E89}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-size:19px;line-height:1.55}
-a{color:var(--azure)}
+a{color:var(--navy)}
 header{display:flex;align-items:center;gap:16px;padding:22px 20px;max-width:860px;margin:0 auto}
 .mark{position:relative;width:48px;height:48px;border-radius:22.4%;overflow:hidden;flex:none;background:var(--bg)}
 .mark i{position:absolute;width:62%;height:62%;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}
@@ -41,7 +41,7 @@ footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 .cta.alt{background:var(--azure)}
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:1em 0}
 .step{background:var(--card);border:3px solid var(--navy);border-radius:18px;padding:16px 18px}
-.step b{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1C3B6F;color:#fff;text-align:center;line-height:38px;font-size:20px;margin-bottom:8px}
+.step b{display:inline-block;width:38px;height:38px;border-radius:50%;background:#1D4E89;color:#fff;text-align:center;line-height:38px;font-size:20px;margin-bottom:8px}
 .step h3{margin:.2em 0 .4em;font-size:20px}
 .step p{margin:0;font-size:17px}
 @media (max-width:600px){body{font-size:17px}h1{font-size:28px}.steps{grid-template-columns:1fr}}
@@ -61,7 +61,7 @@ footer{max-width:860px;margin:0 auto;padding:20px;color:var(--muted);font-size:1
 <div class="card">
 <p><strong>Wat op de iPad blijft.</strong> Foto's en namen staan alleen op de iPad van je locatie. Gesprekken worden nergens bewaard, en er is geen account nodig.</p>
 <p><strong>Luisteren via internet.</strong> Hedwig luistert het best via internet. Het geluid gaat dan naar de spraakdienst en wordt daar omgezet in tekst. Over die gegevensverwerking maken we met je organisatie aparte afspraken. Luisteren op de iPad zelf, zonder internet, is een noodvoorziening voor als de verbinding wegvalt; de herkenning is dan beduidend minder goed.</p>
-<p><strong>Toestemming.</strong> De toestemming aan tafel vraagt Hedwig bij het voorstelrondje aan elke deelnemer zelf.</p>
+<p><strong>Toestemming.</strong> Hedwig vraagt één keer, op de iPad, of het geluid naar Speechmatics mag. Zij vraagt dat niet aan elke deelnemer apart. In het voorstelrondje leest ieder wat er met een opgenomen stem gebeurt en kiest zelf: de stem opnemen of zonder stem verder. De organisatie vertelt de mensen aan tafel dat Hedwig meeluistert en zorgt voor hun toestemming.</p>
 <p><strong>Geen medisch hulpmiddel.</strong> Hedwig is een sociaal hulpmiddel voor gewone gesprekken; niet voor zorgoverleg, intake, diagnostiek of besluiten.</p>
 </div>
 
